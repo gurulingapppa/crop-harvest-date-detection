@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "harvestdate"
+version = "0.1.0"
+description = "Pixel-level Rabi crop harvest dates from Sentinel-2 NDVI data cubes, summarised per field"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gurulingappa" }]
+
+[tool.setuptools]
+packages = ["harvestdate"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

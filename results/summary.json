@@ -1,0 +1,79 @@
+{
+  "season": "Rabi 2024-25",
+  "aoi": "sangrur_punjab",
+  "grid": [
+    1006,
+    1009
+  ],
+  "crs": "EPSG:32643",
+  "composites": 40,
+  "search_window_start": "2025-02-01",
+  "rule": {
+    "threshold_ndvi": 0.22,
+    "min_consecutive": 2,
+    "min_peak_ndvi": 0.5,
+    "sowing_max_ndvi": 0.35
+  },
+  "area_ha": {
+    "harvested": 6029.2,
+    "standing": 1608.7,
+    "not_cropped": 2342.6
+  },
+  "fields": 1666,
+  "harvest_doy": {
+    "median": 99.5,
+    "p10": 99.5,
+    "p90": 104.5,
+    "median_bracket_days": 5.0
+  },
+  "pct_in_mar_apr": 98.9,
+  "pct_in_april": 98.7,
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.18,
+      "harvested": 5474.4,
+      "standing": 2164.2,
+      "not_cropped": 2341.9,
+      "median_doy": 104.5
+    },
+    {
+      "threshold": 0.22,
+      "harvested": 6029.2,
+      "standing": 1608.7,
+      "not_cropped": 2342.6,
+      "median_doy": 99.5
+    },
+    {
+      "threshold": 0.26,
+      "harvested": 6325.8,
+      "standing": 1310.1,
+      "not_cropped": 2344.5,
+      "median_doy": 99.5
+    },
+    {
+      "threshold": 0.3,
+      "harvested": 6549.6,
+      "standing": 1083.8,
+      "not_cropped": 2347.1,
+      "median_doy": 99.5
+    }
+  ],
+  "dynamic_world": {
+    "harvested_px_checked": 602923,
+    "harvested_dw_not_crop_in_may_pct": 92.9,
+    "standing_px_checked": 160865,
+    "standing_dw_crop_in_may_pct": 22.0,
+    "pixels_with_dw_transition": 547785,
+    "dw_same_month_pct": 1.1,
+    "dw_within_1_month_pct": 99.4,
+    "dw_month_minus_ours_counts": {
+      "-3": 122,
+      "-2": 2765,
+      "-1": 9818,
+      "0": 6141,
+      "1": 528597,
+      "2": 327,
+      "3": 15
+    }
+  }
+}
